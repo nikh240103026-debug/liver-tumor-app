@@ -1,0 +1,8 @@
+{
+  "values": [
+    0,
+    1
+  ],
+  "num_classes": 2,
+  "has_liver": false
+}

@@ -1,0 +1,14 @@
+[client]
+toolbarMode = "minimal"          # hides the Deploy button and developer menu
+
+[theme]
+base = "light"
+primaryColor = "#16212a"         # controls stay neutral: orange and blue are reserved for model / doctor
+backgroundColor = "#f4f6f7"
+secondaryBackgroundColor = "#e8ecee"
+textColor = "#16212a"
+borderColor = "#d3dade"
+font = "Atkinson Hyperlegible Next:https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap, sans-serif"
+baseRadius = "6px"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#e8ecee"
