@@ -6,6 +6,7 @@ torch==2.11.0+cpu
 streamlit==1.68.0
 
 numpy
+pandas
 pillow
 plotly
 matplotlib

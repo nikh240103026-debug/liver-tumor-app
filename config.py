@@ -4,9 +4,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 
-# Where you unzip the two Kaggle datasets (see README.md)
-TRAIN_DIR = ROOT.parent / "data" / "train"   # the "new_new_new_lwc_u" dataset (Cancer + Val_Cancer)
-TEST_DIR = ROOT.parent / "data" / "test"     # the "Testing_new_new" dataset (P101, P102, ...)
+# Where the two Kaggle datasets are. Online version: inside this folder, so they are part of the repo.
+# Keep the names lowercase: the server runs Linux, where "Test" and "test" are different folders.
+TRAIN_DIR = ROOT / "data" / "train"   # the "new_new_new_lwc_u" dataset (Cancer + Val_Cancer)
+TEST_DIR = ROOT / "data" / "test"     # the "Testing_new_new" dataset (P101, P102, ...)
 
 CHECKPOINT_DIR = ROOT               # best_unet.pth and mask_info.json are in this folder
 OUTPUT_DIR = ROOT / "outputs"
