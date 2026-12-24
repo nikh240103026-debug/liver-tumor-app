@@ -12,7 +12,7 @@ TEST_DIR = ROOT / "data" / "test"     # the "Testing_new_new" dataset (P101, P10
 CHECKPOINT_DIR = ROOT               # best_unet.pth and mask_info.json are in this folder
 OUTPUT_DIR = ROOT / "outputs"
 
-# The 150-epoch Kaggle model
+# The 200-epoch Kaggle model (best epoch: 181)
 KAGGLE_MODEL = ROOT / "best_unet.pth"
 MODEL_FILE = KAGGLE_MODEL
 

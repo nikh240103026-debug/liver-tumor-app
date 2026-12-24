@@ -450,17 +450,17 @@ def performance_page():
 
 
 def curves_page():
-    ui.heading("Training curves", "How the model improved over 150 epochs of training on Kaggle.")
+    ui.heading("Training curves", "How the model improved over 200 epochs of training on Kaggle.")
     ui.stats([
-        ("150", "Epochs", "The last epoch was also the best one on validation."),
-        ("0.9295", "Train Dice", "At epoch 150."),
-        ("0.9232", "Validation Dice", "At epoch 150, the highest of all epochs."),
-        ("0.7751", "Overall test Dice", "On 26 test patients. See Performance."),
+        ("200", "Epochs", "The app uses the model from epoch 181, the best one on validation."),
+        ("0.9340", "Train Dice", "At epoch 181."),
+        ("0.9258", "Validation Dice", "At epoch 181, the highest of all epochs."),
+        ("0.7708", "Overall test Dice", "On 26 test patients. See Performance."),
     ])
     st.image(str(config.ROOT / "images" / "training_curves.png"), width="stretch",
-             caption="Blue is training, orange is validation. The learning rate was halved at epochs 94 and 146.",
-             alt="Six line charts over 150 epochs: loss falls, while Dice, IoU, pixel accuracy and recall rise "
-                 "and level off; the learning rate drops in two steps")
+             caption="Blue is training, orange is validation. The learning rate was halved 7 times, first at epoch 94.",
+             alt="Six line charts over 200 epochs: loss falls, while Dice, IoU, pixel accuracy and recall rise "
+                 "and level off; the learning rate drops in seven steps")
 
 
 def dataset_page():
@@ -495,7 +495,7 @@ def about_page():
 - **Input:** one grey CT slice, resized to {S}×{S}
 - **Loss:** CrossEntropy + Dice
 - **Optimizer:** Adam, learning rate {config.LR}
-- **Epochs:** {150 if config.MODEL_FILE == config.KAGGLE_MODEL else config.EPOCHS}
+- **Epochs:** {200 if config.MODEL_FILE == config.KAGGLE_MODEL else config.EPOCHS}
 - **Hardware:** {"Kaggle GPU" if config.MODEL_FILE == config.KAGGLE_MODEL else "NVIDIA RTX 3050 6 GB"}, mixed precision
 """)
     b.markdown(f"""
